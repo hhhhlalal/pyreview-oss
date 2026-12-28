@@ -4,6 +4,8 @@
 
 PyReview is a compact, explainable static review utility for Python developers. It parses local source into abstract syntax trees and reports a small set of common reliability and security review signals. It does not execute inspected code, import inspected modules, send source to a service, or use an LLM. There are no third-party runtime dependencies or API keys.
 
+Project documentation: [PyReview website](https://hhhhlalal.github.io/pyreview-oss/).
+
 ## Quick start
 
 Extract the archive and run these commands from the project directory:
